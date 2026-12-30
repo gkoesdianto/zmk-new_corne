@@ -7,7 +7,8 @@ manifest:
   projects:
     - name: eyelash_corne
       url: https://github.com/a741725193/zmk-new_corne
-      revision: main
+      # Pinned: main moved to ZMK 4.1 in Dec 2026 and no longer builds with the v0.3 ZMK below
+      revision: ba1eeab627ba94ac46f7768b3ddc01f97873ca87
     - name: zmk
       remote: cormoran
       revision: v0.3-branch+dya
